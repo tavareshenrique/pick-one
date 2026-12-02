@@ -10,13 +10,13 @@ export function ContentShell({ children }: { children: ReactNode }) {
         <div className="mx-auto flex h-16 max-w-2xl items-center justify-between px-4">
           <Link
             href="/"
-            className="font-display text-lg font-bold tracking-tight focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+            className="font-display text-lg font-bold tracking-tight focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-white"
           >
             Pick One
           </Link>
           <Link
             href="/humores"
-            className="text-sm text-white/70 underline-offset-4 hover:text-white hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+            className="text-sm text-white/70 underline-offset-4 hover:text-white hover:underline focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-white"
           >
             Humores
           </Link>

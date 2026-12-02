@@ -44,7 +44,7 @@ export function DurationStep() {
             aria-checked={state.preset === p.id}
             onClick={() => dispatch({ type: 'preset', preset: p.id })}
             className={cn(
-              'flex min-h-16 flex-col items-start justify-center rounded-2xl border px-4 py-3 text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white',
+              'flex min-h-16 flex-col items-start justify-center rounded-2xl border px-4 py-3 text-left transition-colors focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-white',
               p.id === 'any' && 'col-span-1',
               state.preset === p.id
                 ? 'border-white/70 bg-white/15'

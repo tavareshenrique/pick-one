@@ -39,7 +39,7 @@ export function MoodStep() {
               }}
               className={cn(
                 'flex min-h-[104px] flex-col items-center justify-center gap-1 rounded-2xl border px-1 py-3 text-sm transition-colors',
-                'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white',
+                'focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-white',
                 selected
                   ? 'border-white/70 bg-white/15'
                   : 'border-white/10 bg-white/5 hover:bg-white/10',

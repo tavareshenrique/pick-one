@@ -2,7 +2,6 @@ import './globals.css'
 
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
-// eslint-disable-next-line camelcase
 import { Bricolage_Grotesque, Inter } from 'next/font/google'
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })

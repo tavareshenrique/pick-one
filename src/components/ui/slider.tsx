@@ -30,7 +30,7 @@ const Slider = React.forwardRef<
         <SliderPrimitive.Thumb
           key={i}
           aria-label={thumbLabels?.[i]}
-          className="block h-7 w-7 rounded-full border-2 border-white bg-neutral-900 shadow-lg transition-transform focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-neutral-950 active:scale-110 disabled:opacity-40"
+          className="block h-7 w-7 rounded-full border-2 border-white bg-neutral-900 shadow-lg transition-transform focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-neutral-950 active:scale-110 disabled:opacity-40"
         />
       ))}
     </SliderPrimitive.Root>

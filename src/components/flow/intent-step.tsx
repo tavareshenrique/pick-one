@@ -23,7 +23,7 @@ export function IntentStep() {
               aria-pressed={state.mode === mode}
               onClick={() => dispatch({ type: 'mode', mode })}
               className={cn(
-                'min-h-12 rounded-xl px-2 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white',
+                'min-h-12 rounded-xl px-2 text-sm font-medium transition-colors focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-white',
                 state.mode === mode
                   ? 'bg-white text-neutral-950'
                   : 'text-white/70',
@@ -45,7 +45,7 @@ export function IntentStep() {
           rows={3}
           onChange={(e) => dispatch({ type: 'text', text: e.target.value })}
           placeholder="Ex.: o dia foi longo e quero algo que me abrace"
-          className="resize-none rounded-2xl border border-white/10 bg-white/5 p-3 text-base placeholder:text-white/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+          className="resize-none rounded-2xl border border-white/10 bg-white/5 p-3 text-base placeholder:text-white/30 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-white"
         />
         <span className="self-end text-xs text-white/40">
           {state.moodText.length}/{MAX_TEXT_LENGTH}
