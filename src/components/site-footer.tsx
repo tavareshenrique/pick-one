@@ -19,7 +19,7 @@ export function SiteFooter() {
           <Link
             key={link.href}
             href={link.href}
-            className="underline-offset-4 hover:text-white hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+            className="underline-offset-4 hover:text-white hover:underline focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-white"
           >
             {link.label}
           </Link>

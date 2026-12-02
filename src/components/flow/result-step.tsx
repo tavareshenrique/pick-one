@@ -295,7 +295,7 @@ export function ResultStep() {
             onClick={() =>
               track({ name: 'trailer', props: { movieId: movie.id } })
             }
-            className="flex min-h-12 items-center justify-center gap-2 rounded-full bg-white/10 px-4 text-sm font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+            className="flex min-h-12 items-center justify-center gap-2 rounded-full bg-white/10 px-4 text-sm font-medium focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-white"
           >
             <Play className="h-4 w-4" /> Trailer
           </a>
@@ -330,7 +330,7 @@ function Action({
     <button
       onClick={onClick}
       className={cn(
-        'flex min-h-12 items-center justify-center gap-2 rounded-full px-4 text-sm font-medium transition-transform active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white',
+        'flex min-h-12 items-center justify-center gap-2 rounded-full px-4 text-sm font-medium transition-transform active:scale-95 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-white',
         primary ? 'bg-white font-semibold text-neutral-950' : 'bg-white/10',
       )}
     >
@@ -362,7 +362,7 @@ function Providers({ movie }: { movie: MovieResult }) {
             aria-selected={tab === id}
             onClick={() => setTab(id)}
             className={cn(
-              'min-h-10 flex-1 rounded-full transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white',
+              'min-h-10 flex-1 rounded-full transition-colors focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-white',
               tab === id ? 'bg-white text-neutral-950' : 'text-white/70',
             )}
           >
@@ -429,7 +429,7 @@ function ProviderLogo({
           props: { movieId, kind, name: provider.name },
         })
       }
-      className="block h-11 w-11 overflow-hidden rounded-xl outline-none transition duration-150 hover:brightness-125 hover:ring-2 hover:ring-inset hover:ring-white/80 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-white"
+      className="block h-11 w-11 overflow-hidden rounded-xl outline-hidden transition duration-150 hover:brightness-125 hover:ring-2 hover:ring-inset hover:ring-white/80 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-white"
     >
       {image}
     </a>
@@ -448,7 +448,7 @@ function CinemaCard({
     <motion.section
       initial={{ opacity: 0, y: 6 }}
       animate={{ opacity: 1, y: 0 }}
-      className="flex gap-3 rounded-2xl border border-white/15 bg-gradient-to-br from-white/15 to-white/5 p-3"
+      className="flex gap-3 rounded-2xl border border-white/15 bg-linear-to-br from-white/15 to-white/5 p-3"
     >
       {movie.poster && (
         <Image
@@ -481,7 +481,7 @@ function CinemaCard({
                 },
               })
             }
-            className="flex min-h-12 items-center rounded-full bg-white px-4 text-sm font-semibold text-neutral-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+            className="flex min-h-12 items-center rounded-full bg-white px-4 text-sm font-semibold text-neutral-950 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-white"
           >
             Ver sessões
           </a>
@@ -497,7 +497,7 @@ function CinemaCard({
               })
               onDismiss()
             }}
-            className="min-h-12 rounded-full bg-white/10 px-4 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+            className="min-h-12 rounded-full bg-white/10 px-4 text-sm focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-white"
           >
             Prefiro ficar em casa
           </button>
@@ -521,10 +521,10 @@ function Loading() {
         <div className="flex gap-4 rounded-3xl bg-white/5 p-4">
           <div className="h-48 w-32 rounded-xl bg-white/10" />
           <div className="flex-1 space-y-3">
-            <div className="h-6 w-3/4 rounded bg-white/10" />
-            <div className="h-4 w-1/2 rounded bg-white/10" />
-            <div className="h-4 w-full rounded bg-white/10" />
-            <div className="h-4 w-5/6 rounded bg-white/10" />
+            <div className="h-6 w-3/4 rounded-sm bg-white/10" />
+            <div className="h-4 w-1/2 rounded-sm bg-white/10" />
+            <div className="h-4 w-full rounded-sm bg-white/10" />
+            <div className="h-4 w-5/6 rounded-sm bg-white/10" />
           </div>
         </div>
       </div>

@@ -45,7 +45,7 @@ export default function HumoresPage() {
             <li key={mood.id}>
               <Link
                 href={`/humor/${page.slug}`}
-                className="flex gap-3 rounded-2xl border border-white/10 bg-white/5 p-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+                className="flex gap-3 rounded-2xl border border-white/10 bg-white/5 p-4 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-white"
               >
                 <Emoji code={mood.emoji} size={48} />
                 <span className="flex flex-col gap-1">

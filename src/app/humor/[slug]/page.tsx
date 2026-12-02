@@ -152,7 +152,7 @@ export default async function HumorPage({
 
         <Link
           href={`/?humor=${page.slug}`}
-          className="inline-flex min-h-14 items-center justify-center rounded-full bg-white px-6 text-center text-base font-semibold text-neutral-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-neutral-950"
+          className="inline-flex min-h-14 items-center justify-center rounded-full bg-white px-6 text-center text-base font-semibold text-neutral-950 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-neutral-950"
         >
           Quero um filme para esse humor
         </Link>
