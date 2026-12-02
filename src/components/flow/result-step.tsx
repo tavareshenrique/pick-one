@@ -46,9 +46,6 @@ export function ResultStep() {
 
   useEffect(() => {
     const ctrl = new AbortController()
-    setStatus('loading')
-    setCinemaDismissed(false)
-    shown.current = new Set()
     const past = getHistory()
     history.current = new Set(past)
     ;(async () => {
@@ -88,8 +85,8 @@ export function ResultStep() {
       }
     })()
     return () => ctrl.abort()
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [state.run])
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- remount via key={run} resets UI; fetch once per run
+  }, [])
 
   function another() {
     if (!data || !movie) return

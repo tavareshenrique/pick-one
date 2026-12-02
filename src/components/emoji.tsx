@@ -1,4 +1,3 @@
-/* eslint-disable @next/next/no-img-element */
 import { cn } from '@/lib/utils'
 
 /** Noto Animated Emoji (Google, CC BY 4.0). Estático se prefers-reduced-motion. */

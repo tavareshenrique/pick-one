@@ -80,7 +80,7 @@ export function Flow() {
             {step === 0 && <MoodStep />}
             {step === 1 && <IntentStep />}
             {step === 2 && <DurationStep />}
-            {step === 3 && <ResultStep />}
+            {step === 3 && <ResultStep key={state.run} />}
           </motion.div>
         </AnimatePresence>
       </main>
