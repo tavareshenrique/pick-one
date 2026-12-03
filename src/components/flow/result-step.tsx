@@ -13,7 +13,6 @@ import { AnimatePresence, motion } from 'motion/react'
 import Image from 'next/image'
 import { useCallback, useEffect, useRef, useState } from 'react'
 
-import { AdSlot } from '@/components/ads/ad-slot'
 import { getMood } from '@/config/moods'
 import { getVisitId, track } from '@/lib/analytics'
 import { toAnalyticsMovie } from '@/lib/analytics-movie'
@@ -308,9 +307,7 @@ export function ResultStep() {
         <p className="text-center text-xs text-white/50">
           Se estiver pesado demais, conversar ajuda: CVV 188, 24h, gratuito.
         </p>
-      ) : (
-        <AdSlot />
-      )}
+      ) : null}
     </div>
   )
 }

@@ -5,12 +5,12 @@ import { ContentShell } from '@/components/content/content-shell'
 export const metadata: Metadata = {
   title: 'Privacidade',
   description:
-    'O que o Pick One guarda: anúncios não personalizados, analytics, o evento anônimo, o histórico no aparelho, o Turnstile e o texto enviado à IA.',
+    'O que o Pick One guarda: analytics, o evento anônimo, o histórico no aparelho, o Turnstile e o texto enviado à IA.',
   alternates: { canonical: '/privacidade' },
   openGraph: {
     title: 'Privacidade',
     description:
-      'O que o Pick One guarda: anúncios não personalizados, analytics, o evento anônimo, o histórico no aparelho, o Turnstile e o texto enviado à IA.',
+      'O que o Pick One guarda: analytics, o evento anônimo, o histórico no aparelho, o Turnstile e o texto enviado à IA.',
     url: '/privacidade',
   },
 }
@@ -29,30 +29,6 @@ export default function PrivacidadePage() {
             aparelho, e o que fica nele.
           </p>
         </header>
-
-        <section className="flex flex-col gap-4">
-          <h2 className="font-display text-2xl font-bold text-white">
-            Google AdSense
-          </h2>
-          <p>
-            O anúncio aparece só na tela de resultado, depois que um filme está
-            pronto. O script do Google AdSense é carregado nesse momento, não na
-            abertura do site. Os anúncios são pedidos como não personalizados: o
-            site marca{' '}
-            <code className="text-white/90">requestNonPersonalizedAds</code>{' '}
-            antes do anúncio entrar.
-          </p>
-          <p>
-            Mesmo sem personalização, o Google e os parceiros dele podem usar
-            cookies para medir exibição, limitar repetição e evitar fraude. O
-            que eles fazem com esses dados está em{' '}
-            <a href="https://policies.google.com/technologies/partner-sites">
-              Como o Google usa dados quando você visita sites dos nossos
-              parceiros
-            </a>
-            .
-          </p>
-        </section>
 
         <section className="flex flex-col gap-4">
           <h2 className="font-display text-2xl font-bold text-white">
